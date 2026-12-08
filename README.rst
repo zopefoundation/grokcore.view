@@ -278,9 +278,9 @@ Directives
     human-readable name (``skin_name``).
 
 ``path(relative_or_absolute_path)``
-    Directove used in a DirectoryResource registration to point to a non-
-    package directory(hierarchy) containing resources like images, css files,
-    etc.
+    Directove used in a DirectoryResource registration to point to a
+    non-package directory(hierarchy) containing resources like images, css
+    files, etc.
 
 Other
 -----
