@@ -4,7 +4,9 @@ Changes
 5.2 (unreleased)
 ----------------
 
-- Nothing changed yet.
+- Add support for Python 3.15.
+
+- Drop support for Python 3.10.
 
 
 5.1 (2026-03-19)
@@ -125,8 +127,8 @@ Changes
 
 - Use the component registration api in grokcore.component.
 
-- Improve error message when a templatedir() directive points to a non-
-  existent directory. (fix launchpad issue 680528).
+- Improve error message when a templatedir() directive points to a
+  non-existent directory. (fix launchpad issue 680528).
 
 - Improve error message when a template is required for a component
   but cannot be found (Fix Launchpad issue #225855, #242698).
